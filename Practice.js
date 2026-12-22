@@ -16,3 +16,5 @@ function checkEvenOdd(num){
 }
 
 console.log(checkEvenOdd(9))
+
+

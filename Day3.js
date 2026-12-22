@@ -13,3 +13,5 @@ function add (a ,b){
 
 let result = add(10,8);
 console.log(result);
+
+//return ends the function and sends a value back to the caller.

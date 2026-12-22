@@ -24,18 +24,16 @@ else:
             print("prime number")
 
 
-num=121
 
-orignal=num
 
-reversed=0
+num=[10,20,30,40,50]
 
-while num>0:
-    digit=num%10
-    reversed=reversed*10+digit
-    num=num//10
+largest=num[0]
 
-    if orignal==reversed:
-        print("palindrome number")
-    else:
-        print("not a palindrome")
+for num in num:
+    if num > largest:
+        largest=num
+
+
+
+
